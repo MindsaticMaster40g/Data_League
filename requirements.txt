@@ -1,0 +1,71 @@
+# ==============================================================================
+# HOW TO RUN THIS PROJECT (GUIDE FOR WINDOWS & LINUX)
+# ==============================================================================
+# Even if you have 0 software knowledge, you can run this project by following
+# these simple steps:
+#
+# PREREQUISITE:
+# You must have Python installed on your computer.
+# Download it from https://www.python.org/downloads/ if you don't have it.
+#
+# STEP 1: OPEN YOUR TERMINAL OR COMMAND PROMPT
+# - On Windows: Press Win + R, type "cmd" and press Enter.
+# - On Linux: Press Ctrl + Alt + T to open a terminal.
+#
+# STEP 2: NAVIGATE TO THE PROJECT FOLDER
+# Use the 'cd' command to go to the folder where you downloaded this project.
+# Example: cd path/to/Data_League
+#
+# STEP 3: CREATE A VIRTUAL ENVIRONMENT (Recommended)
+# This keeps the project's packages separate from your computer's main packages.
+# - On Windows: python -m venv venv
+# - On Linux: python3 -m venv venv
+#
+# STEP 4: ACTIVATE THE VIRTUAL ENVIRONMENT
+# - On Windows: venv\Scripts\activate
+# - On Linux: source venv/bin/activate
+#
+# STEP 5: INSTALL REQUIRED LIBRARIES
+# Run the following command to install all the necessary packages listed below:
+# pip install -r requirements.txt
+#
+# STEP 6: RUN THE PROJECT
+# Once everything is installed, you can run the scripts. For example:
+# - On Windows: python scripts\v1\Catboost.py
+# - On Linux: python3 scripts/v1/Catboost.py
+# ==============================================================================
+
+alembic==1.18.4
+catboost==1.2.10
+colorlog==6.10.1
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.62.1
+graphviz==0.21
+greenlet==3.3.2
+joblib==1.5.3
+kiwisolver==1.5.0
+lightgbm==4.6.0
+Mako==1.3.10
+MarkupSafe==3.0.3
+matplotlib==3.10.8
+narwhals==2.18.0
+numpy==2.4.3
+nvidia-nccl-cu12==2.29.7
+optuna==4.8.0
+packaging==26.0
+pandas==3.0.1
+pillow==12.1.1
+plotly==6.6.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+PyYAML==6.0.3
+scikit-learn==1.8.0
+scipy==1.17.1
+seaborn==0.13.2
+six==1.17.0
+SQLAlchemy==2.0.48
+threadpoolctl==3.6.0
+tqdm==4.67.3
+typing_extensions==4.15.0
+xgboost==3.2.0

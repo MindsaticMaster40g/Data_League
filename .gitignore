@@ -1,0 +1,32 @@
+# Python / Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs / Editor
+.vscode/
+.idea/
+*.swp
+
+# ML Models and Large Files
+models/
+*.pkl
+*.h5
+*.pt
+*.pth
+*.joblib
+*.model
+
+# Project Specific
+catboost_info/
+data/
+results/
+lightgbm_v2_01.pkl
+
+# OS generated files
+.DS_Store
+Thumbs.db
