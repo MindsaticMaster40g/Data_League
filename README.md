@@ -1,4 +1,4 @@
-# 🏆 Data League 2026 - Kaggle Competition
+# Data League 2026 - Kaggle Competition
 
 ![Kaggle Rank](https://img.shields.io/badge/Kaggle-Rank%2020-blue)
 ![Score](https://img.shields.io/badge/PR--AUC-0.5149-brightgreen)
@@ -8,7 +8,7 @@ Welcome to the official repository for the Kaggle **Data League 2026** competiti
 
 ---
 
-## 🎯 Project Overview
+## Project Overview
 The goal of this competition was to accurately predict whether a patient will show up for their medical appointment (No-Show prediction). This is a highly imbalanced classification problem where precision and recall are critical.
 
 Our solution focuses on:
@@ -18,7 +18,7 @@ Our solution focuses on:
 
 ---
 
-## 📊 Leaderboard & Results
+## Leaderboard & Results
 We achieved **Rank 20** on the final leaderboard (an incredible jump of 29 places). 
 
 ### Best Submissions Highlights
@@ -30,7 +30,7 @@ We achieved **Rank 20** on the final leaderboard (an incredible jump of 29 place
 
 ---
 
-## 🧠 Feature Engineering (The Secret Sauce)
+## Feature Engineering (The Secret Sauce)
 The success of this model heavily relied on extracting deep behavioral patterns from the raw data.
 
 1. **Behavior Streaks:**
@@ -50,7 +50,7 @@ The success of this model heavily relied on extracting deep behavioral patterns 
 
 ---
 
-## 🏗️ Modeling Strategy
+## Modeling Strategy
 *   **Primary Models**: `CatBoostClassifier` (with built-in categorical handling) and `LightGBM`.
 *   **Hyperparameter Tuning**: Automated via `Optuna` to maximize PR-AUC.
 *   **Validation**: 5-Fold Stratified Cross-Validation.
@@ -61,7 +61,7 @@ The success of this model heavily relied on extracting deep behavioral patterns 
 
 ---
 
-## 🚀 How to Run (For Beginners)
+## How to Run (For Beginners)
 
 Even if you have **0 software knowledge**, you can easily run this project! 
 Check the `requirements.txt` file for a step-by-step English guide designed for both **Windows** and **Linux** users. It will walk you through creating a virtual environment and running the scripts.
@@ -86,7 +86,7 @@ python scripts/v3/catboost_v3.py
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 *   `scripts/`: Contains all Python scripts (`v1`, `v2`, `v2.5`, `v3` progression).
     *   `v3/preproccesing_v3.py`: The final, unified data pipeline.
     *   `v3/catboost_v3_5fold.py`: The robust 5-fold training script.
